@@ -2,6 +2,10 @@ h1 {
     text-align: center; 
     color: darkgreen;
 }
+table {
+    border: thin 
+    border-collapse: separate;
+}
 th {
     border: inset rgb(1, 126, 137);
 }
