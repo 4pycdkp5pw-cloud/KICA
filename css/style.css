@@ -3,7 +3,7 @@ h1 {
     color: darkgreen;
 }
 table {
-    border: thin 
+    border: medium solid rgb(1, 126, 137);
     border-collapse: separate;
 }
 th {
