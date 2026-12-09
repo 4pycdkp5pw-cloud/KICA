@@ -2,16 +2,12 @@ h1 {
     text-align: center; 
     color: darkgreen;
 }
-table {
-    border: medium solid yellowgreen;
-    border-collapse: collapse;
-}
 th {
-    border: inset yellowgreen;
+    border: inset rgb(1, 126, 137);
 }
 h1 {
     border: ridge green;
 }
 td {
-    border: medium dotted ;
+    border: outset rgb(1, 126, 137);
 }
